@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime-C60lm6uB.js";import{i as t,n,r}from"./framework-BgSIrAUN.js";import i from"./page-CUKmES5z.js";var a=e(r(),1),o=t();n(),(0,a.createContext)(`zh`),[`red`,`green`,`white`,`blue`,`black`,`gold`].slice(0,5);function s(){return(0,o.jsx)(i,{})}export{s as default};
