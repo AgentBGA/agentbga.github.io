@@ -6,6 +6,8 @@ This repository publishes the static introduction from [the original Pages relea
 
 ## Updating the site
 
+Keep `citation.js` and `citation.css`. Restore the stylesheet link and deferred script for these files in the head of both `index.html` and `arena.html` after replacing the generated files.
+
 Use a clean checkout of the source revision you want to publish. From its `web/` directory, run the following with Node.js 22.13 or newer.
 
 ```sh

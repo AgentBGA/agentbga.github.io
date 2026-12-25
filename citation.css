@@ -1,0 +1,14 @@
+.arena-page[lang=en] #citation [lang=zh-CN],
+.arena-page[lang=zh-CN] #citation [lang=en] { display: none; }
+#citation { padding: 32px 0 48px; border-top: 1px solid var(--intro-line); }
+#citation .citation-heading, #citation .citation-bar {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+}
+#citation h2 { margin: 0; font-size: clamp(26px, 3vw, 38px); letter-spacing: -.04em; }
+#citation a { color: var(--intro-green); font-size: 14px; }
+#citation p { margin: 6px 0 20px; color: var(--intro-muted); }
+#citation .citation-box { background: white; border: 1px solid var(--intro-line); border-radius: 14px; }
+#citation .citation-bar { padding: 12px 20px; border-bottom: 1px solid var(--intro-line); font-size: 14px; }
+#citation button { background: var(--intro-green); color: white; font: inherit; padding: 8px 14px; border: 0; border-radius: 8px; cursor: pointer; }
+#citation button:hover { background: var(--intro-ink); }
+#citation pre { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; padding: 18px 20px; font: 13px/1.65 ui-monospace, monospace; }
